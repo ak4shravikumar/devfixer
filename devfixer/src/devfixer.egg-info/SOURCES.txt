@@ -1,0 +1,6 @@
+pyproject.toml
+src/devfixer/cli.py
+src/devfixer.egg-info/PKG-INFO
+src/devfixer.egg-info/SOURCES.txt
+src/devfixer.egg-info/dependency_links.txt
+src/devfixer.egg-info/top_level.txt
